@@ -4,7 +4,7 @@ QQ Music `.mflac` 格式转换工具，将加密的 `.mflac` 文件还原为标�
 
 ## 功能
 
-- 解密 QQ Music 新版加密格式
+- 转化 QQ Music 新版文件mflac格式
 - 输出 M4A (ALAC 无损) / MP3 320kbps / FLAC
 - 自动嵌入专辑封面
 - 保留原始元数据标签
